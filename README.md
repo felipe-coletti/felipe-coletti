@@ -4,6 +4,8 @@
   <h3>Software Engineer &amp; UI/UX Designer</h3>
   
   <p>React · TypeScript &amp; JavaScript · Go · Java · PostgreSQL · MongoDB · SQLite · Python</p>
+
+  <p>You can <a href="https://buymeacoffee.com/felipecoletti" target="_blank">buy me a coffee</a> or <a href="https://github.com/sponsors/felipe-coletti" target="_blank">sponsor me on GitHub</a>.</p>
   
   <p>
       <a href="https://www.linkedin.com/in/felipecolettii/" target="_blank">linkedin</a> ·
